@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selected Works | Teewilz Media</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="preloader" id="preloader">
+        <h1 class="logo-large">ARCHIVE<span class="dot">.</span></h1>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">TEEWILZ<span class="dot">.</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="portfolio.css">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="portfolio-hero section-padding">
+            <div class="container text-center">
+                <div class="reveal">
+                    <p class="subtitle">A Decade of Visual Excellence</p>
+                    <h1 class="bold-headline">Selected <br><span class="accent-text">Works</span></h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-secondary">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">The <span class="accent-text">Showreel</span></h2>
+                    <p class="subtitle" style="margin-top: -2rem; margin-bottom: 3rem;">Experience our best cinematography in motion.</p>
+                </div>
+                
+                <div class="showreel-container reveal delay-1 gallery-trigger" data-type="video" data-src="https://www.w3schools.com/html/mov_bbb.mp4">
+                    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1600&auto=format&fit=crop" alt="Showreel Cover">
+                    <div class="play-btn-large">
+                        <div class="play-icon">▶</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">Case <span class="accent-text">Studies</span></h2>
+                </div>
+
+                <div class="portfolio-filters reveal delay-1">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="cinematography">Video</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="identity">Identity</button>
+                </div>
+
+                <div class="bento-grid" id="bentoGrid">
+                    
+                    <div class="bento-item large reveal delay-1" data-category="commercial">
+                        <div class="image-wrapper gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=1200&auto=format&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=1200&auto=format&fit=crop" alt="Vogue">
+                        </div>
+                        <div class="bento-content">
+                            <span class="category-tag">Commercial</span>
+                            <h3>Vogue Global</h3>
+                        </div>
+                    </div>
+
+                    <div class="bento-item reveal delay-2" data-category="identity">
+                        <div class="image-wrapper gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=800&auto=format&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=800&auto=format&fit=crop" alt="Noir">
+                        </div>
+                        <div class="bento-content">
+                            <span class="category-tag">Identity</span>
+                            <h3>Noir Aesthetics</h3>
+                        </div>
+                    </div>
+
+                    <div class="bento-item reveal delay-3" data-category="cinematography">
+                        <div class="image-wrapper gallery-trigger" data-type="video" data-src="https://www.w3schools.com/html/mov_bbb.mp4">
+                            <img src="https://images.unsplash.com/photo-1600132806608-231446b2e7af?q=80&w=800&auto=format&fit=crop" alt="Echoes">
+                            <div class="mini-play-btn">▶</div>
+                        </div>
+                        <div class="bento-content">
+                            <span class="category-tag">Video</span>
+                            <h3>Echoes Short</h3>
+                        </div>
+                    </div>
+
+                    <div class="bento-item wide reveal delay-1" data-category="commercial">
+                        <div class="image-wrapper gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1200&auto=format&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1200&auto=format&fit=crop" alt="Nike">
+                        </div>
+                        <div class="bento-content">
+                            <span class="category-tag">Commercial</span>
+                            <h3>Nike: Defy</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-secondary">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">Visual <span class="accent-text">Archive</span></h2>
+                    <p class="subtitle" style="margin-top: -2rem; margin-bottom: 3rem;">A curated selection of our best still photography.</p>
+                </div>
+
+                <div class="masonry-gallery">
+                    <div class="masonry-item reveal"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=800&auto=format&fit=crop" class="gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop" alt="Gallery"></div>
+                    <div class="masonry-item reveal delay-1"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=800&auto=format&fit=crop" class="gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200&auto=format&fit=crop" alt="Gallery"></div>
+                    <div class="masonry-item reveal delay-2"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop" class="gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&auto=format&fit=crop" alt="Gallery"></div>
+                    <div class="masonry-item reveal"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=800&auto=format&fit=crop" class="gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=1200&auto=format&fit=crop" alt="Gallery"></div>
+                    <div class="masonry-item reveal delay-1"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=800&auto=format&fit=crop" class="gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1200&auto=format&fit=crop" alt="Gallery"></div>
+                    <div class="masonry-item reveal delay-2"><img src="https://images.unsplash.com/photo-1511407397940-d57f68e81203?q=80&w=800&auto=format&fit=crop" class="gallery-trigger" data-type="image" data-src="https://images.unsplash.com/photo-1511407397940-d57f68e81203?q=80&w=1200&auto=format&fit=crop" alt="Gallery"></div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section-padding text-center">
+            <div class="container reveal">
+                <h2 class="bold-headline">Have a <span class="accent-text">Vision?</span></h2>
+                <a href="index.html#contact" class="btn-primary glow-effect">Start a Project</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="logo">TEEWILZ<span class="dot">.</span></div>
+            <p>&copy; 2026 Teewilz Media. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a> <a href="#">Twitter</a> <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="media-modal" id="mediaModal">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <div class="modal-content" id="modalContent">
+            </div>
+    </div>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>

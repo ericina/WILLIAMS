@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Teewilz Media</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="preloader" id="preloader">
+        <h1 class="logo-large">CONNECT<span class="dot">.</span></h1>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">TEEWILZ<span class="dot">.</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="portfolio.html">Work</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="contact-page-wrapper">
+        <section class="portfolio-hero section-padding">
+            <div class="container text-center">
+                <div class="reveal">
+                    <p class="subtitle">Don't Be A Stranger</p>
+                    <h1 class="bold-headline">Let's <br><span class="accent-text">Talk.</span></h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" style="padding-top: 0;">
+            <div class="container">
+                <div class="contact-layout-grid">
+                    
+                    <div class="contact-info-side">
+                        <div class="info-bento-grid">
+                            
+                            <div class="info-card reveal delay-1">
+                                <h3>Direct</h3>
+                                <a href="mailto:hello@teewilzmedia.com" class="contact-link">hello@teewilzmedia.com</a>
+                                <a href="tel:+2348000000000" class="contact-link">+234 (0) 800 000 0000</a>
+                            </div>
+
+                            <div class="info-card image-card reveal delay-2">
+                                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop" alt="Office HQ">
+                                <div class="card-overlay">
+                                    <h3>Headquarters</h3>
+                                    <p>14 Innovation Drive<br>Abuja, FCT, Nigeria</p>
+                                </div>
+                            </div>
+
+                            <div class="info-card reveal delay-3">
+                                <h3>Socials</h3>
+                                <div class="social-pills">
+                                    <a href="#" class="social-pill">Instagram</a>
+                                    <a href="#" class="social-pill">Twitter (X)</a>
+                                    <a href="#" class="social-pill">LinkedIn</a>
+                                    <a href="#" class="social-pill">Behance</a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="contact-form-side reveal delay-2">
+                        <div class="form-wrapper">
+                            <h2 style="margin-bottom: 2rem; font-family: 'Inter', sans-serif; font-weight: 300;">Fill in the details, and we’ll get back to you within 24 hours.</h2>
+                            <form class="contact-form full-page-form" id="contactForm">
+                                
+                                <div class="form-row">
+                                    <div class="input-group">
+                                        <input type="text" id="firstName" placeholder="First Name" required>
+                                    </div>
+                                    <div class="input-group">
+                                        <input type="text" id="lastName" placeholder="Last Name" required>
+                                    </div>
+                                </div>
+
+                                <div class="input-group">
+                                    <input type="email" id="emailPage" placeholder="Email Address" required>
+                                </div>
+                                
+                                <div class="input-group">
+                                    <select id="serviceType" required>
+                                        <option value="" disabled selected>What do you need help with?</option>
+                                        <option value="video">Cinematography / Video Production</option>
+                                        <option value="brand">Brand Identity</option>
+                                        <option value="web">Digital Design / Web</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="input-group">
+                                    <textarea id="messagePage" rows="5" placeholder="Tell us about your project, timeline, and budget..." required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn-primary glow-effect" style="width: 100%;">Submit Inquiry</button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="logo">TEEWILZ<span class="dot">.</span></div>
+            <p>&copy; 2026 Teewilz Media. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a> <a href="#">Twitter</a> <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
